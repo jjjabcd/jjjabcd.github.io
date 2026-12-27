@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#11141d" />
+    <meta name="description" content="나만의 브라우저 시작 페이지" />
+    <title>Start — 나의 시작 페이지</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg?v=2" />
+    <style>
+      :root{color-scheme:dark;--bg:#10131b;--surface:#1b202b;--surface-hover:#252c39;--line:#343b49;--text:#f5f4ef;--muted:#9ba4b2;--accent:#d4f17a;--shadow:0 22px 65px #080b13a8}
+      *{box-sizing:border-box}html{min-height:100%}body{min-height:100vh;margin:0;background:radial-gradient(ellipse 70% 60% at 80% -15%,#354049 0%,transparent 65%),radial-gradient(ellipse 55% 45% at -15% 75%,#242e34 0%,transparent 70%),var(--bg);color:var(--text);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR",sans-serif}
+      button,input,select{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+      .shell{width:min(1120px,calc(100% - 64px));margin:0 auto;padding:42px 0 80px}.topbar,.brand,.top-actions,.section-heading,.search,.search-controls,.tile-bottom,.footer{display:flex;align-items:center}.topbar,.section-heading,.footer{justify-content:space-between}.brand{gap:11px;font-size:14px;font-weight:700;letter-spacing:.02em}.brand-mark{width:30px;height:30px;border-radius:9px;background:var(--accent);color:#19200e;display:grid;place-items:center;font-size:21px;font-weight:800}.top-actions{gap:10px}.pill-button{border:1px solid var(--line);background:#ffffff0b;color:var(--muted);border-radius:999px;padding:9px 14px;font-size:13px;transition:.2s}.pill-button:hover{color:var(--text);background:#ffffff16}.hero{padding:112px 0 58px}.eyebrow{color:var(--accent);font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase}.time{margin:12px 0 4px;font-size:clamp(76px,11vw,132px);font-weight:650;letter-spacing:-.085em;line-height:1;font-variant-numeric:tabular-nums}.greeting{margin:14px 0 0;color:#c6ccd4;font-size:clamp(20px,2.5vw,28px);font-weight:400;letter-spacing:-.04em}.date{color:var(--muted);font-size:14px}.search{max-width:740px;height:68px;margin:0 0 78px;padding:0 13px 0 22px;background:#f5f4ef;border:1px solid #ffffff55;border-radius:19px;box-shadow:var(--shadow);gap:14px}.search-icon{color:#555d65;font-size:23px;line-height:1}.search input{min-width:0;flex:1;border:0;outline:0;background:transparent;color:#1b202b;font-size:17px}.search input::placeholder{color:#848c95}.search-controls{gap:8px}.search select{max-width:104px;appearance:none;border:0;background:transparent;color:#5c6470;font-size:13px;cursor:pointer}.search button{height:42px;border:0;border-radius:11px;background:#d4f17a;color:#273019;padding:0 19px;font-size:13px;font-weight:700}.search button:hover{background:#c6e66a}.section-heading{margin-bottom:20px;gap:20px}.section-title{margin:0;font-size:21px;font-weight:650;letter-spacing:-.035em}.section-subtitle{margin:2px 0 0;color:var(--muted);font-size:13px}.add-button{border:1px solid var(--line);background:#ffffff0b;color:var(--text);border-radius:10px;padding:9px 13px;font-size:13px}.add-button:hover{background:#ffffff18}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.tile{min-height:150px;padding:21px;border:1px solid #ffffff13;border-radius:18px;background:linear-gradient(145deg,#ffffff0d,#ffffff05),var(--surface);box-shadow:0 9px 28px #00000019;display:flex;flex-direction:column;justify-content:space-between;transition:transform .18s,border-color .18s,background .18s}.tile:hover{transform:translateY(-3px);border-color:#ffffff3a;background:var(--surface-hover)}.tile-top{display:flex;justify-content:space-between;align-items:flex-start}.tile-icon{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:var(--tile-color,#d4f17a);color:#131820;font-size:19px;font-weight:800}.tile-edit{width:29px;height:29px;display:grid;place-items:center;border:0;border-radius:8px;background:transparent;color:#b3bcc8;font-size:19px;opacity:0;transition:.18s}.tile:hover .tile-edit,.tile-edit:focus-visible{opacity:1}.tile-edit:hover{background:#ffffff18}.tile-bottom{justify-content:space-between;gap:10px}.tile-name{font-size:16px;font-weight:650;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tile-domain{color:var(--muted);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tile-arrow{color:#a9b1bd;font-size:19px}.empty{grid-column:1/-1;border:1px dashed var(--line);border-radius:18px;padding:40px;color:var(--muted);text-align:center}.footer{margin-top:70px;color:#798390;font-size:12px;gap:12px}.footer a{text-decoration:underline;text-underline-offset:3px}.dialog-backdrop{position:fixed;inset:0;background:#05070bbc;display:grid;place-items:center;padding:20px;z-index:5}.dialog-backdrop[hidden]{display:none}.dialog{width:min(430px,100%);padding:28px;border:1px solid #ffffff2b;border-radius:22px;background:#202631;box-shadow:var(--shadow)}.dialog-head{display:flex;justify-content:space-between;align-items:center}.dialog h2{margin:0;font-size:22px;letter-spacing:-.04em}.close-button{border:0;background:transparent;color:var(--muted);font-size:25px}.dialog p{margin:7px 0 24px;color:var(--muted);font-size:13px}.field{display:block;margin:15px 0;color:#d8dee6;font-size:13px;font-weight:600}.field input{display:block;width:100%;height:46px;margin-top:8px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:#151922;color:var(--text);outline:none}.field input:focus{border-color:var(--accent)}.dialog-actions{display:flex;justify-content:space-between;gap:8px;margin-top:24px}.dialog-actions button{border:0;border-radius:10px;padding:10px 16px;font-size:13px;font-weight:700}.save-button{margin-left:auto;background:var(--accent);color:#18210c}.delete-button{background:#ffffff12;color:#ffaaaa}.error{min-height:20px;color:#ffabab;font-size:12px}
+      .tile{position:relative}.tile-link{position:absolute;inset:0;z-index:1;border-radius:inherit}.tile-link:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.tile-edit{position:relative;z-index:2}
+      /* A quieter frame and a small visual anchor for the open space above the links. */
+      .topbar{padding-bottom:22px;border-bottom:1px solid #ffffff19}.brand-mark{border-radius:10px;box-shadow:0 0 28px #d4f17a30}.hero{display:flex;align-items:center;justify-content:space-between;gap:36px;padding:86px 0 53px}.hero-copy{min-width:0}.hero-art{position:relative;flex:0 0 286px;height:224px;overflow:hidden;border:1px solid #ffffff1e;border-radius:27px;background:radial-gradient(circle at 70% 25%,#d4f17a20,transparent 46%),linear-gradient(145deg,#2b3440,#171d27);box-shadow:inset 0 1px #ffffff13,0 20px 40px #00000024}.hero-art::before,.hero-art::after{content:"";position:absolute;border:1px solid #d4f17a66;border-radius:50%;width:190px;height:190px;left:71px;top:-32px}.hero-art::after{width:268px;height:268px;left:31px;top:-71px;border-color:#d4f17a27}.art-spark{position:absolute;top:52px;left:119px;color:var(--accent);font-size:76px;font-weight:200;line-height:1;transform:rotate(-14deg);text-shadow:0 0 34px #d4f17a75}.art-caption{position:absolute;left:23px;bottom:22px;color:#d5dece;font-size:12px;letter-spacing:.17em;text-transform:uppercase}.art-index{position:absolute;right:22px;bottom:21px;color:#8f9a9b;font-size:11px}.search{max-width:100%;margin-bottom:68px;border-radius:17px;box-shadow:0 20px 48px #03060c65}.section-heading{margin-bottom:18px}.tile{min-height:158px;border-color:#ffffff1b;border-radius:20px;background:radial-gradient(circle at 10% 0%,color-mix(in srgb,var(--tile-color,#d4f17a) 12%,transparent),transparent 45%),#1b202b}.tile:hover{border-color:color-mix(in srgb,var(--tile-color,#d4f17a) 48%,#ffffff30);background:radial-gradient(circle at 10% 0%,color-mix(in srgb,var(--tile-color,#d4f17a) 18%,transparent),transparent 55%),#232b37}.tile-icon{box-shadow:0 8px 18px #00000020}.tile-arrow{transition:transform .18s}.tile:hover .tile-arrow{transform:translate(2px,-2px)}
+      @media(max-width:800px){.hero-art{flex-basis:220px;height:190px}.hero-art::before{left:39px}.hero-art::after{left:0}.art-spark{left:89px;top:45px}}
+      @media(max-width:600px){.topbar{padding-bottom:17px}.hero{padding:69px 0 43px}.hero-art{display:none}.search{margin-bottom:56px}.tile{min-height:140px}}
+      @media(max-width:800px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hero{padding-top:88px}}@media(max-width:600px){.shell{width:min(100% - 34px,1120px);padding-top:24px}.hero{padding:78px 0 45px}.search{height:62px;margin-bottom:58px}.search-controls select{max-width:78px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tile{min-height:132px;padding:16px}.footer{align-items:flex-start;flex-direction:column;margin-top:52px}}@media(max-width:380px){.grid{grid-template-columns:1fr}.tile{min-height:115px}.top-actions .pill-button{padding:7px 10px}}@media(hover:none){.tile-edit{opacity:1}}@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+      @media(max-width:600px){.top-actions .date{display:none}}
+      .brand-icon{display:block;width:30px;height:30px;border-radius:9px;box-shadow:0 0 28px #d4f17a30}
+      .category-bar{display:flex;align-items:center;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 0 20px;padding:2px 0 5px}.category-bar::-webkit-scrollbar{display:none}.category-tab{flex:none;border:1px solid #ffffff1c;border-radius:999px;background:#ffffff08;color:#aeb7c3;padding:8px 14px;font-size:13px;line-height:1.2;transition:background .18s,color .18s,border-color .18s}.category-tab:hover{background:#ffffff15;color:var(--text)}.category-tab[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#1b250c;font-weight:700}.category-count{margin-left:7px;opacity:.65;font-size:11px}.field-note{display:block;margin-top:5px;color:var(--muted);font-size:11px}
+      .grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}.tile{min-height:116px;padding:15px;border-radius:16px}.tile-icon{width:34px;height:34px;border-radius:10px;font-size:16px}.tile-edit{width:25px;height:25px;font-size:17px}.tile-name{font-size:14px}.tile-domain{font-size:11px}.tile-arrow{font-size:16px}
+      .tile-icon.has-image{background:#f5f6f1}.tile-favicon{display:block;width:23px;height:23px;object-fit:contain}
+      @media(max-width:1100px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}@media(max-width:800px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:600px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tile{min-height:106px;padding:13px}}@media(max-width:380px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+      .grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}.tile{min-height:68px;padding:12px;display:flex;flex-direction:row;align-items:center;justify-content:flex-start;gap:10px;border-radius:14px}.tile-icon{flex:none;width:32px;height:32px;border-radius:9px}.tile-favicon{width:22px;height:22px}.tile-name{min-width:0;flex:1;font-size:16px;font-weight:650;line-height:1.2}.tile-edit{flex:none;margin-left:auto}
+      @media(max-width:1100px){.grid{grid-template-columns:repeat(5,minmax(0,1fr))}}@media(max-width:800px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}@media(max-width:600px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tile{min-height:62px;padding:10px;gap:8px}.tile-name{font-size:14px}}@media(max-width:380px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+      .tile-name{font-size:14px}@media(max-width:600px){.tile-name{font-size:13px}}
+    </style>
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div class="brand"><img class="brand-icon" src="./favicon.svg?v=2" alt="" /><span>MY START</span></div>
+        <div class="top-actions"><span class="date" id="top-date"></span><button class="pill-button" id="edit-toggle" type="button">＋ 바로가기</button></div>
+      </header>
+      <section class="hero" aria-label="현재 시간">
+        <div class="hero-copy"><div class="eyebrow">A little space to begin</div><h1 class="time" id="clock">00:00</h1><p class="greeting" id="greeting">좋은 하루 보내세요.</p></div>
+        <div class="hero-art" aria-hidden="true"><span class="art-spark">✳</span><span class="art-caption">Your day, your way</span><span class="art-index">01 / START</span></div>
+      </section>
+      <form class="search" id="search-form" role="search">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input id="search-input" type="search" autocomplete="off" aria-label="웹 검색" placeholder="무엇을 찾아볼까요?" />
+        <div class="search-controls"><select id="search-engine" aria-label="검색 엔진"><option value="google">Google</option><option value="naver">Naver</option><option value="duckduckgo">DuckDuckGo</option></select><button type="submit">검색 ↗</button></div>
+      </form>
+      <section aria-labelledby="links-title">
+        <div class="section-heading"><div><h2 class="section-title" id="links-title">자주 가는 곳</h2><p class="section-subtitle">필요한 곳으로 한 번에 이동하세요.</p></div><button class="add-button" id="add-link" type="button">＋ 사이트 추가</button></div>
+        <div class="category-bar" id="category-bar" aria-label="바로가기 카테고리"></div>
+        <div class="grid" id="link-grid"></div>
+      </section>
+      <footer class="footer"><span>Make today count ✳</span><span>바로가기는 이 브라우저에 저장됩니다.</span></footer>
+    </main>
+    <div class="dialog-backdrop" id="dialog-backdrop" hidden>
+      <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="dialog-title">
+        <div class="dialog-head"><h2 id="dialog-title">사이트 추가</h2><button class="close-button" id="close-dialog" type="button" aria-label="닫기">×</button></div>
+        <p>자주 방문하는 사이트를 시작 페이지에 추가하세요.</p>
+        <form id="link-form"><label class="field">이름<input id="link-name" maxlength="32" required placeholder="예: GitHub" /></label><label class="field">주소<input id="link-url" type="url" required placeholder="https://example.com" /></label><label class="field">카테고리<input id="link-category" list="category-options" maxlength="16" required placeholder="예: 작업" /><span class="field-note">기존 카테고리를 선택하거나 새 이름을 입력하세요.</span></label><datalist id="category-options"></datalist><label class="field">아이콘 주소 (선택)<input id="link-icon" type="url" placeholder="https://example.com/icon.png" /><span class="field-note">비워두면 사이트의 favicon.ico를 사용합니다.</span></label><div class="error" id="form-error" role="alert"></div><div class="dialog-actions"><button class="delete-button" id="delete-link" type="button" hidden>삭제</button><button class="save-button" type="submit">저장하기</button></div></form>
+      </div>
+    </div>
+    <script>
+      (() => {
+        const defaults = [
+          { name: "Notion", url: "https://app.notion.com/p/2edee3c1d96b81f5a764fcc851a92c2a", color: "#f0eee5", category: "작업" },
+          { name: "Calendar", url: "https://calendar.notion.com/", color: "#e9edf8", category: "작업" },
+          { name: "내 사이트", url: "https://jjjabcd.github.io/", color: "#d4f17a", category: "작업" },
+          { name: "Radar", url: "https://tagirshin.com/radar/", color: "#b9d2ff", category: "도구" },
+          { name: "APC Lab", url: "https://sites.google.com/view/hallym-apclab/home?authuser=0", color: "#a5d1ef", category: "작업" },
+          { name: "APC NAS", url: "https://syn4-axboa3xtpmmip6sa3dfahysx5y-210-115-226-66.apclab-1336-hallym.direct.quickconnect.to:5001/#/signin", color: "#b8c1f4", category: "작업" },
+          { name: "Make", url: "https://us2.make.com/organization/9625388/dashboard", color: "#d5b3ff", category: "작업" },
+          { name: "Google", url: "https://www.google.com/", color: "#a9c7ff", category: "도구" },
+          { name: "YouTube", url: "https://www.youtube.com/", color: "#ff8e8e", category: "콘텐츠" },
+          { name: "Naver", url: "https://www.naver.com/", color: "#8fe9b3", category: "도구" },
+          { name: "Gmail", url: "https://mail.google.com/", color: "#ffc7a4", category: "작업" },
+          { name: "ChatGPT", url: "https://chatgpt.com/", color: "#89dfcc", category: "도구" },
+          { name: "Claude", url: "https://claude.ai/", color: "#e5b394", category: "도구" },
+          { name: "롤체지지", url: "https://lolchess.gg/", color: "#f4cf8f", category: "게임" },
+          { name: "LOL.PS", url: "https://lol.ps/", color: "#b1def5", category: "게임" },
+          { name: "OP.GG", url: "https://op.gg/", color: "#bbacf5", category: "게임" }
+        ];
+        const storageKey = "vivaldi-home-links-v2";
+        const previousDefaultUrls = new Set(["https://www.google.com", "https://www.youtube.com", "https://github.com", "https://mail.google.com", "https://www.naver.com", "https://www.notion.so", "https://chatgpt.com", "https://jjjabcd.github.io"].map(url => new URL(url).href));
+        const engineKey = "vivaldi-home-search-engine-v1";
+        const grid = document.getElementById("link-grid");
+        const backdrop = document.getElementById("dialog-backdrop");
+        const form = document.getElementById("link-form");
+        const nameField = document.getElementById("link-name");
+        const urlField = document.getElementById("link-url");
+        const iconField = document.getElementById("link-icon");
+        const categoryField = document.getElementById("link-category");
+        const categoryBar = document.getElementById("category-bar");
+        const categoryOptions = document.getElementById("category-options");
+        const deleteButton = document.getElementById("delete-link");
+        const error = document.getElementById("form-error");
+        let editing = -1;
+        let selectedCategory = "전체";
+        let links;
+        try {
+          const saved = JSON.parse(localStorage.getItem(storageKey));
+          if (Array.isArray(saved)) links = saved.filter(item => item && typeof item.name === "string" && typeof item.url === "string");
+          else {
+            const previous = JSON.parse(localStorage.getItem("vivaldi-home-links-v1"));
+            const newUrls = new Set(defaults.map(item => new URL(item.url).href));
+            const custom = Array.isArray(previous) ? previous.filter(item => item && typeof item.name === "string" && typeof item.url === "string" && safeUrl(item.url) && !previousDefaultUrls.has(safeUrl(item.url)) && !newUrls.has(safeUrl(item.url))) : [];
+            links = [...defaults, ...custom]; save();
+          }
+        } catch { links = defaults; }
+        function save() { try { localStorage.setItem(storageKey, JSON.stringify(links)); } catch { /* Private browsing can block storage. */ } }
+        function safeUrl(value) {
+          try { const url = new URL(value.trim()); return ["https:", "http:"].includes(url.protocol) ? url.href : null; } catch { return null; }
+        }
+        function faviconUrl(link, siteUrl) {
+          return (typeof link.icon === "string" && safeUrl(link.icon)) || new URL("/favicon.ico", siteUrl).href;
+        }
+        function categoryFor(link) {
+          if (typeof link.category === "string" && link.category.trim()) return link.category.trim();
+          return defaults.find(item => item.url === link.url)?.category || "기타";
+        }
+        function categories() {
+          const used = new Set(links.map(categoryFor));
+          const preferred = ["작업", "도구", "콘텐츠", "게임", "기타"].filter(category => used.has(category));
+          return [...preferred, ...[...used].filter(category => !preferred.includes(category)).sort((a, b) => a.localeCompare(b, "ko"))];
+        }
+        function renderCategories() {
+          const list = categories();
+          if (selectedCategory !== "전체" && !list.includes(selectedCategory)) selectedCategory = "전체";
+          categoryBar.replaceChildren();
+          ["전체", ...list].forEach(category => {
+            const button = document.createElement("button"); button.type = "button"; button.className = "category-tab";
+            button.setAttribute("aria-pressed", String(selectedCategory === category));
+            button.append(document.createTextNode(category));
+            const count = document.createElement("span"); count.className = "category-count"; count.textContent = category === "전체" ? links.length : links.filter(link => categoryFor(link) === category).length;
+            button.append(count);
+            button.addEventListener("click", () => { selectedCategory = category; render(); });
+            categoryBar.append(button);
+          });
+        }
+        function render() {
+          renderCategories();
+          grid.replaceChildren();
+          const visible = links.map((link, index) => ({ link, index })).filter(({ link }) => selectedCategory === "전체" || categoryFor(link) === selectedCategory);
+          if (!visible.length) { const empty = document.createElement("div"); empty.className = "empty"; empty.textContent = "아직 바로가기가 없어요. 사이트를 추가해 보세요."; grid.append(empty); return; }
+          visible.forEach(({ link, index }) => {
+            const url = safeUrl(link.url); if (!url) return;
+            const card = document.createElement("div"); card.className = "tile"; card.style.setProperty("--tile-color", link.color || "#d4f17a");
+            const open = document.createElement("a"); open.className = "tile-link"; open.href = url; open.setAttribute("aria-label", link.name + " 열기");
+            const icon = document.createElement("span"); icon.className = "tile-icon"; icon.style.setProperty("--tile-color", link.color || "#d4f17a"); icon.textContent = link.name.trim().charAt(0).toUpperCase() || "↗";
+            const favicon = document.createElement("img"); favicon.className = "tile-favicon"; favicon.alt = ""; favicon.referrerPolicy = "no-referrer";
+            favicon.addEventListener("load", () => { icon.replaceChildren(favicon); icon.classList.add("has-image"); });
+            favicon.src = faviconUrl(link, url);
+            const edit = document.createElement("button"); edit.className = "tile-edit"; edit.type = "button"; edit.textContent = "⋯"; edit.setAttribute("aria-label", link.name + " 편집"); edit.addEventListener("click", event => { event.preventDefault(); event.stopPropagation(); openDialog(index); });
+            const title = document.createElement("span"); title.className = "tile-name"; title.textContent = link.name;
+            card.append(open, icon, title, edit); grid.append(card);
+          });
+        }
+        function openDialog(index = -1) {
+          editing = index; form.reset(); error.textContent = "";
+          document.getElementById("dialog-title").textContent = index < 0 ? "사이트 추가" : "사이트 편집";
+          deleteButton.hidden = index < 0;
+          categoryOptions.replaceChildren();
+          new Set(["작업", "도구", "콘텐츠", "게임", "기타", ...categories()]).forEach(category => { const option = document.createElement("option"); option.value = category; categoryOptions.append(option); });
+          if (index >= 0) { nameField.value = links[index].name; urlField.value = links[index].url; categoryField.value = categoryFor(links[index]); iconField.value = links[index].icon || ""; }
+          else categoryField.value = selectedCategory === "전체" ? "작업" : selectedCategory;
+          backdrop.hidden = false; nameField.focus();
+        }
+        function closeDialog() { backdrop.hidden = true; editing = -1; }
+        document.getElementById("edit-toggle").addEventListener("click", () => openDialog());
+        document.getElementById("add-link").addEventListener("click", () => openDialog());
+        document.getElementById("close-dialog").addEventListener("click", closeDialog);
+        backdrop.addEventListener("click", event => { if (event.target === backdrop) closeDialog(); });
+        document.addEventListener("keydown", event => { if (event.key === "Escape" && !backdrop.hidden) closeDialog(); if (event.key === "/" && backdrop.hidden && !["INPUT", "TEXTAREA"].includes(document.activeElement.tagName)) { event.preventDefault(); document.getElementById("search-input").focus(); } });
+        form.addEventListener("submit", event => {
+          event.preventDefault(); const url = safeUrl(urlField.value); if (!url) { error.textContent = "http 또는 https 주소를 입력해 주세요."; return; }
+          const item = { name: nameField.value.trim(), url, color: editing >= 0 ? links[editing].color : "#d4f17a", category: categoryField.value.trim() };
+          if (!item.name) { error.textContent = "이름을 입력해 주세요."; return; }
+          if (!item.category) { error.textContent = "카테고리를 입력해 주세요."; return; }
+          if (item.category === "전체") { error.textContent = "‘전체’는 카테고리 이름으로 사용할 수 없어요."; return; }
+          if (iconField.value.trim()) { const iconUrl = safeUrl(iconField.value); if (!iconUrl) { error.textContent = "아이콘 주소는 http 또는 https로 입력해 주세요."; return; } item.icon = iconUrl; }
+          if (editing < 0) links.push(item); else links[editing] = item;
+          selectedCategory = item.category;
+          save(); render(); closeDialog();
+        });
+        deleteButton.addEventListener("click", () => { if (editing < 0) return; links.splice(editing, 1); save(); render(); closeDialog(); });
+        const engine = document.getElementById("search-engine");
+        try { engine.value = localStorage.getItem(engineKey) || "google"; } catch { engine.value = "google"; }
+        engine.addEventListener("change", () => { try { localStorage.setItem(engineKey, engine.value); } catch {} });
+        document.getElementById("search-form").addEventListener("submit", event => {
+          event.preventDefault(); const query = document.getElementById("search-input").value.trim(); if (!query) return;
+          const urls = { google: "https://www.google.com/search?q=", naver: "https://search.naver.com/search.naver?query=", duckduckgo: "https://duckduckgo.com/?q=" };
+          location.href = (urls[engine.value] || urls.google) + encodeURIComponent(query);
+        });
+        function updateClock() {
+          const now = new Date(); document.getElementById("clock").textContent = new Intl.DateTimeFormat("ko-KR", { hour: "2-digit", minute: "2-digit", hour12: false }).format(now);
+          document.getElementById("top-date").textContent = new Intl.DateTimeFormat("ko-KR", { month: "long", day: "numeric", weekday: "long" }).format(now);
+          const hour = now.getHours(); document.getElementById("greeting").textContent = hour < 6 ? "조용한 새벽, 좋은 시간 보내세요." : hour < 12 ? "좋은 아침이에요. 오늘도 잘 시작해봐요." : hour < 18 ? "좋은 오후예요. 잠깐 숨을 고르세요." : "좋은 저녁이에요. 오늘도 수고했어요.";
+        }
+        render(); updateClock(); setInterval(updateClock, 30000);
+      })();
+    </script>
+  </body>
+</html>
